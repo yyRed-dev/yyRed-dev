@@ -41,6 +41,23 @@
 
 ---
 
+### 🖥️ Projects
+<details open>
+<summary><b>📚 Complementary Activities Portal</b> · Node.js · Express · Prisma · MySQL</summary>
+<br>
+
+REST API for managing extracurricular hours at UNIFOR. Students submit certificates and track progress, coordinators review submissions. I built the **back-end** in a team project.
+
+- 20+ REST routes with role-based access control
+- MySQL database (10 tables) with Prisma ORM
+- bcrypt password hashing and login rate limiting
+
+🔗 [Repository](https://github.com/yyRed-dev/Portal-Atv-Complementares)
+<br><br>
+</details>
+
+---
+
 ### 📫 Contact
 
 <div align="center">
