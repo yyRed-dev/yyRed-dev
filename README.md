@@ -67,6 +67,20 @@ Interactive board where a game master posts quests for a tabletop RPG group.
 <br><br>
 </details>
 
+<details closed>
+<summary><b>⚔️ RPG Combat Simulator</b> | Java · OOP</summary>
+<br>
+
+Turn-based battle game in the terminal, inspired by D&D. Choose one of 5 classes, each with unique abilities, and fight a random enemy using dice-based attack rolls.
+
+- Abstract class, inheritance and polymorphism
+- Composition with weapons and spells
+- Dice system from d3 to d20
+
+🔗 [Repository](https://github.com/yyRed-dev/SimuladorCombateRPG)
+<br><br>
+</details>
+
 ---
 
 ### 📫 Contact
