@@ -41,9 +41,9 @@
 
 ---
 
-### 🖥️ Projects
-<details open>
-<summary><b>📚 Complementary Activities Portal</b> · Node.js · Express · Prisma · MySQL</summary>
+### 🖥️ Cool Projects
+<details closed>
+<summary><b>📚 Complementary Activities Portal</b> | Node.js · Express · Prisma · MySQL</summary>
 <br>
 
 REST API for managing extracurricular hours at UNIFOR. Students submit certificates and track progress, coordinators review submissions. I built the **back-end** in a team project.
