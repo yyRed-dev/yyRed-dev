@@ -56,6 +56,16 @@ REST API for managing extracurricular hours at UNIFOR. Students submit certifica
 <br><br>
 </details>
 
+<details closed>
+<summary><b>🗺️ Quest Board</b> | JavaScript · HTML · CSS</summary>
+<br>
+
+Interactive board where a game master posts quests for a tabletop RPG group.
+
+🔗 [Repository](https://github.com/yyRed-dev/quadroMissoes)
+<br><br>
+</details>
+
 ---
 
 ### 📫 Contact
