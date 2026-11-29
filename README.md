@@ -4,7 +4,7 @@
 🚀 Focused on growing as a developer  
 📚 Currently learning Java & Web
 
-🌎 Native Portuguese [BR] | Fluent in English | Intermediate Spanish | Learning Chinese
+🌎 Native Portuguese [BR] | Fluent in English | Learning Chinese
 
 ---
 
@@ -21,7 +21,7 @@
   <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
   <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
   <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg">
+  <img height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
 
   <br><br>
 
